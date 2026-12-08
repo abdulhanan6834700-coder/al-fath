@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Al Fath Quran Academy offers online Quran classes for children and adults, including Noorani Qaida, Tajweed, Quran reading, Hifz, Tafseer and Islamic Studies.">
+<meta name="theme-color" content="#071f20">
+<title>Al Fath Quran Academy | Learn the Quran</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#071f20;--bg2:#0a2929;--panel:#103533;
+--line:rgba(205,231,215,.16);--cream:#f2eee1;
+--muted:#b7c9bf;--gold:#d7c58e;--mint:#b9e5d2;
+--max:1160px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.container{width:min(var(--max),calc(100% - 48px));margin:auto}
+.announcement{background:#0d3430;color:var(--mint);font-size:12px;text-align:center;padding:8px 15px;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:20;background:rgba(7,31,32,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;min-width:205px}
+.brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:"Amiri",serif;font-size:24px}
+.brand-name{font-family:"Playfair Display",serif;font-size:20px;line-height:1.05}
+.brand-name small{display:block;font:600 9px "DM Sans",sans-serif;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:25px;font-size:12px;color:#d0dbd4}
+.nav-links a:hover{color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.menu-toggle{display:none;background:none;color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:8px 11px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:999px;border:1px solid transparent;font-size:12px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--mint);color:#102e29}
+.btn-primary:hover{background:#d1f0df;transform:translateY(-2px)}
+.btn-outline{border-color:rgba(201,229,213,.35);color:var(--cream);background:transparent}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.btn-gold{background:var(--gold);color:#24332a}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.19em;text-transform:uppercase}
+.eyebrow:before{content:"";width:23px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}
+h1,h2,.serif{font-family:"Playfair Display",serif;font-weight:500;letter-spacing:-.035em}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.08;margin:20px 0}
+h1 em,h2 em{color:var(--mint);font-weight:500}
+h2{font-size:clamp(31px,4vw,45px);line-height:1.15;margin:13px 0 15px}
+.lead{color:var(--muted);max-width:510px;font-size:14px}
+.muted{color:var(--muted)}
+
+.hero{padding:76px 0 50px;overflow:hidden;position:relative;background:radial-gradient(ellipse at 78% 30%,rgba(35,94,75,.28),transparent 40%),linear-gradient(110deg,#082323,#0b302c)}
+.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:48px}
+.hero-copy .lead{max-width:475px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}
+.micro-note{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.micro-note span{color:var(--mint);font-size:15px}
+.hero-art{min-height:420px;position:relative;display:grid;place-items:center}
+.arch{width:min(390px,88%);height:390px;border:1px solid rgba(215,197,142,.55);border-radius:190px 190px 25px 25px;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(5,15,15,.22),rgba(0,0,0,.28)),url('quran.png') center/cover}
+.arch:after{content:"";position:absolute;inset:13px;border:1px solid rgba(215,197,142,.35);border-radius:180px 180px 18px 18px}
+.recitation-float{position:absolute;bottom:28px;left:0;right:0;margin:auto;width:min(370px,100%);background:rgba(15,54,49,.94);border:1px solid rgba(195,225,207,.28);border-radius:17px;padding:14px 17px;display:flex;align-items:center;gap:13px;box-shadow:0 18px 45px #031515}
+.play-round{width:39px;height:39px;border-radius:50%;border:1px solid var(--mint);color:var(--mint);background:transparent}
+.recitation-float small{display:block;color:var(--muted);font-size:10px}
+.recitation-float strong{font-size:12px}
+.sound-bars{margin-left:auto;color:var(--gold);letter-spacing:2px}
+
+.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0b2c2b}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.trust-item{padding:20px 24px;display:flex;gap:13px;align-items:center;border-right:1px solid var(--line)}
+.trust-item:last-child{border:0}
+.trust-icon{font-size:21px;color:var(--gold)}
+.trust-item strong{font-size:12px;display:block}
+.trust-item small{font-size:10px;color:var(--muted)}
+
+section{padding:78px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+.section-head .lead{max-width:380px;font-size:12px;margin:0}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.course-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#103733,#0b2829);transition:.25s}
+.course-card:hover{transform:translateY(-5px);border-color:rgba(215,197,142,.5)}
+.course-art{height:115px;display:grid;place-items:center;font-family:"Amiri",serif;font-size:43px;color:var(--gold);background:linear-gradient(135deg,rgba(23,83,66,.9),rgba(8,34,35,.9))}
+.course-card:nth-child(2) .course-art{background:linear-gradient(135deg,#51472e,#173a36)}
+.course-card:nth-child(3) .course-art{background:linear-gradient(135deg,#34344e,#153735)}
+.course-body{padding:20px}
+.course-kicker{font-size:9px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;font-weight:700}
+.course-body h3{font:500 23px "Playfair Display",serif;margin:8px 0}
+.course-body p{font-size:12px;color:var(--muted);min-height:58px;margin-bottom:14px}
+.course-link{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:13px;font-size:11px;color:var(--mint);font-weight:700}
+
+.lesson-section{background:#0b302e;border-block:1px solid var(--line)}
+.lesson-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}
+.lesson-card{border:1px solid rgba(197,227,207,.23);border-radius:20px;padding:25px;background:linear-gradient(145deg,#19443d,#102f30);box-shadow:0 22px 55px rgba(0,0,0,.15)}
+.lesson-top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.lesson-top small{display:block;color:var(--gold);font-size:9px;letter-spacing:.15em}
+.lesson-top h3{font:500 29px "Playfair Display",serif;margin:3px 0}
+.surah-arabic{font-family:"Amiri",serif;color:var(--gold);font-size:20px}
+.verse-arabic{font-family:"Amiri",serif;font-size:30px;line-height:2.15;text-align:center;direction:rtl;margin:24px 0 7px;color:#f5f0e2}
+.translation{text-align:center;color:var(--mint);font-size:12px;min-height:24px}
+.audio-controls{border-top:1px solid var(--line);margin-top:20px;padding-top:17px}
+.audio-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.audio-row select{background:#0b2929;color:var(--cream);border:1px solid var(--line);border-radius:9px;padding:9px;font-size:11px;min-width:0}
+.audio-main{display:flex;align-items:center;gap:8px;margin-top:14px}
+.audio-main button{background:rgba(185,229,210,.12);border:1px solid var(--line);color:var(--cream);border-radius:50%;width:38px;height:38px}
+.audio-main .main-play{background:var(--mint);color:#0c3029;width:45px;height:45px;border:0}
+.audio-status{font-size:10px;color:var(--muted);margin-left:auto}
+.progress{width:100%;height:5px;background:rgba(255,255,255,.12);border-radius:9px;margin-top:14px;overflow:hidden}
+.progress div{height:100%;width:0;background:var(--mint);transition:width .2s}
+
+.fees{background:var(--bg)}
+.pricing-box{display:grid;grid-template-columns:1.3fr .7fr;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#0d302f}
+.pricing-options{padding:26px}
+.pricing-result{padding:27px;background:linear-gradient(145deg,#1b493d,#12332f);display:flex;flex-direction:column;justify-content:center}
+.currency-row,.plan-row{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 20px}
+.chip,.plan{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:8px 13px;font-size:10px}
+.chip.active,.plan.active{background:var(--mint);color:#102e29;border-color:var(--mint)}
+.plan{border-radius:9px;min-width:105px}
+.pricing-result small{color:var(--gold);font-size:9px;letter-spacing:.16em}
+.price{font:500 43px "Playfair Display",serif;margin:6px 0}
+.price span{font:12px "DM Sans",sans-serif;color:var(--muted)}
+.pricing-result p{font-size:11px;color:var(--muted)}
+
+.faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:45px}
+.faq-list details{border-bottom:1px solid var(--line);padding:15px 0}
+.faq-list summary{cursor:pointer;list-style:none;font-size:12px;font-weight:600;display:flex;justify-content:space-between;gap:15px}
+.faq-list summary:after{content:"+";color:var(--mint);font-size:19px}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{color:var(--muted);font-size:12px;margin:12px 25px 2px 0}
+
+.cta-panel{background:linear-gradient(110deg,#17473b,#10332f);border:1px solid rgba(215,197,142,.24);border-radius:22px;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;overflow:hidden}
+.cta-panel h2{font-size:34px;margin:8px 0}
+.cta-panel p{color:var(--muted);font-size:12px;margin:0}
+.cta-actions{position:relative;z-index:1;min-width:180px;text-align:center}
+.cta-actions small{display:block;color:var(--muted);font-size:10px;margin-top:10px}
+
+footer{padding:55px 0 22px;background:#061a1c;border-top:1px solid var(--line)}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding-bottom:35px}
+.footer-about p{font-size:11px;color:var(--muted);max-width:270px;margin-top:15px}
+.footer-col strong{font-size:10px;letter-spacing:.13em;color:var(--gold);display:block;margin-bottom:15px}
+.footer-col a,.footer-col span{display:block;font-size:11px;color:var(--muted);margin:9px 0}
+.footer-col a:hover{color:var(--mint)}
+.footer-bottom{border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;gap:15px;color:#8fa69b;font-size:10px}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:50;display:none;place-items:center;padding:20px}
+.modal.open{display:grid}
+.modal-card{width:min(520px,100%);background:#103330;border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}
+.modal-card h3{font:500 28px "Playfair Display",serif}
+.modal-close{position:absolute;right:16px;top:13px;background:none;border:0;color:var(--cream);font-size:24px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-grid input,.form-grid select,.form-grid textarea{width:100%;background:#092827;color:var(--cream);border:1px solid var(--line);border-radius:9px;padding:12px;font-size:12px}
+.form-grid textarea{grid-column:1/-1;min-height:80px}
+.form-grid .full{grid-column:1/-1}
+.form-note{font-size:10px;color:var(--muted);margin:12px 0 0}
+
+/* WhatsApp floating logo */
+.whatsapp-float{
+position:fixed;width:58px;height:58px;right:24px;bottom:24px;
+background:#25D366;color:white;border-radius:50%;
+display:flex;align-items:center;justify-content:center;
+z-index:9999;box-shadow:0 5px 20px rgba(0,0,0,.35);
+transition:.25s
+}
+.whatsapp-float:hover{transform:scale(1.1);background:#20bd5a}
+.whatsapp-float svg{width:34px;height:34px;fill:currentColor}
+.contact-direct{display:flex;flex-wrap:wrap;gap:12px;margin-top:15px}
+.contact-direct a{font-size:12px;color:var(--mint)}
+@media(max-width:850px){
+.nav-links{gap:14px}
+.hero-grid{gap:20px}
+.hero-art{min-height:360px}
+.arch{height:330px}
+.lesson-grid{gap:25px}
+.footer-top{grid-template-columns:1.3fr 1fr 1fr}
+.footer-col:last-child{grid-column:2/4}
+}
+@media(max-width:680px){
+.container{width:min(100% - 34px,var(--max))}
+.announcement{font-size:10px}
+.nav{height:68px}
+.brand{min-width:0}
+.brand-name{font-size:17px}
+.nav-actions>.btn{display:none}
+.menu-toggle{display:block}
+.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 25px 22px;background:#082323;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+.nav-links.open{display:flex}
+.hero{padding:52px 0 38px}
+.hero-grid{grid-template-columns:1fr}
+.hero-art{min-height:340px}
+.arch{height:320px;width:78%}
+.recitation-float{width:90%;bottom:8px}
+.trust-grid{grid-template-columns:1fr}
+.trust-item{border-right:0;border-bottom:1px solid var(--line);padding:13px 8px}
+.trust-item:last-child{border:0}
+section{padding:58px 0}
+.section-head{display:block}
+.section-head .lead{margin-top:12px}
+.course-grid{grid-template-columns:1fr}
+.course-art{height:95px}
+.course-body p{min-height:0}
+.lesson-grid,.faq-grid{grid-template-columns:1fr;gap:24px}
+.lesson-card{padding:18px}
+.verse-arabic{font-size:25px}
+.pricing-box{grid-template-columns:1fr}
+.pricing-result{padding:23px}
+.plan{flex:1;min-width:calc(50% - 8px)}
+.cta-panel{display:block;padding:26px}
+.cta-actions{text-align:left;margin-top:22px}
+.footer-top{grid-template-columns:1fr 1fr;gap:25px}
+.footer-about{grid-column:1/-1}
+.footer-col:last-child{grid-column:auto}
+.footer-bottom{display:block}
+.footer-bottom span{display:block;margin-top:8px}
+.form-grid{grid-template-columns:1fr}
+.form-grid textarea,.form-grid .full{grid-column:auto}
+.whatsapp-float{width:54px;height:54px;right:16px;bottom:18px}
+}
+</style>
+</head>
+
+<body>
+<div class="announcement">ENROLLMENT OPEN · PERSONAL ONLINE QURAN CLASSES FOR ALL AGES</div>
+
+<header>
+<div class="container nav">
+<a class="brand" href="#home">
+<span class="brand-mark">الفتح</span>
+<span class="brand-name">Al Fath<small>Quran Academy</small></span>
+</a>
+
+<nav class="nav-links" id="navLinks">
+<a href="#courses">Courses</a>
+<a href="#lesson">Listen to Quran</a>
+<a href="#fees">Fee Structure</a>
+<a href="#faq">FAQs</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="nav-actions">
+<a class="btn btn-primary" href="#contact">Free trial</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+</div>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="hero-copy">
+<div class="eyebrow">Online Quran Academy</div>
+<h1>Learn the Quran,<br><em>one letter at a time.</em></h1>
+<p class="lead">One-to-one online Quran classes for children and adults. Learn to read with a caring teacher who listens, corrects gently and moves at your pace.</p>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="#contact">Book 3 free classes →</a>
+<a class="btn btn-outline" href="#courses">Explore courses</a>
+</div>
+<div class="micro-note"><span>✓</span> Flexible timings · Male and female tutors · Learn from anywhere</div>
+</div>
+
+<div class="hero-art">
+<div class="arch" role="img" aria-label="Holy Quran"></div>
+<div class="recitation-float">
+<button class="play-round" id="heroPlay">▶</button>
+<div><small>Recitation preview</small><strong>Listen to Al-Fatihah</strong></div>
+<div class="sound-bars">▂▅▃▇▅</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="trust-strip">
+<div class="container trust-grid">
+<div class="trust-item"><div class="trust-icon">◷</div><div><strong>30-minute classes</strong><small>Live lessons at your convenience</small></div></div>
+<div class="trust-item"><div class="trust-icon">♧</div><div><strong>Male or female tutors</strong><small>Tell us your preference</small></div></div>
+<div class="trust-item"><div class="trust-icon">文</div><div><strong>English or Urdu</strong><small>Learn in a familiar language</small></div></div>
+</div>
+</div>
+
+<section id="courses">
+<div class="container">
+<div class="section-head">
+<div><div class="eyebrow">Our courses</div><h2>Where would you like to <em>begin?</em></h2></div>
+<p class="lead">A learning path for every age and level, from first Arabic letters to confident Quran recitation and memorisation.</p>
+</div>
+
+<div class="course-grid">
+<article class="course-card"><div class="course-art">ا ب ت</div><div class="course-body"><div class="course-kicker">First letters</div><h3>Noorani Qaida</h3><p>Learn Arabic letter shapes, short vowels and how to join sounds into words.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">تجويد</div><div class="course-body"><div class="course-kicker">Recitation</div><h3>Quran Reading with Tajweed</h3><p>Learn the rules of Tajweed, correct pronunciation, pauses and beautiful recitation.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">حفظ</div><div class="course-body"><div class="course-kicker">Memorisation</div><h3>Hifz-ul-Quran</h3><p>Memorise new Quran passages with a structured revision and daily learning plan.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">قرآن</div><div class="course-body"><div class="course-kicker">Reading</div><h3>Quran Nazra</h3><p>Learn to read the Holy Quran fluently with correct pronunciation and regular practice.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">ترجمہ</div><div class="course-body"><div class="course-kicker">Understanding</div><h3>Quran Translation</h3><p>Understand the meanings of Quranic verses through Urdu and English translation.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">تفسیر</div><div class="course-body"><div class="course-kicker">Knowledge</div><h3>Quran Tafseer</h3><p>Study the explanation, lessons and guidance of Quranic verses.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">نماز</div><div class="course-body"><div class="course-kicker">Daily Practice</div><h3>Namaz & Daily Duas</h3><p>Learn Salah, essential supplications, daily duas and their meanings.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">اسلام</div><div class="course-body"><div class="course-kicker">For Children</div><h3>Basic Islamic Studies</h3><p>Learn Islamic manners, beliefs, basic knowledge and everyday practices.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+
+<article class="course-card"><div class="course-art">📖</div><div class="course-body"><div class="course-kicker">For Adults</div><h3>Quran for Beginners</h3><p>A step-by-step Quran learning programme designed for adult beginners.</p><a class="course-link" href="#contact">Course details <span>＋</span></a></div></article>
+</div>
+</div>
+</section>
+
+<section class="lesson-section" id="lesson">
+<div class="container lesson-grid">
+<div>
+<div class="eyebrow">Interactive lesson preview</div>
+<h2>Listen to a verse.<br><em>Explore each word.</em></h2>
+<p class="lead">Choose a surah and listen to its recitation verse by verse. Follow the Arabic text and read the English translation as you learn.</p>
+<p class="muted" style="font-size:11px">Audio streaming is provided by EveryAyah. Quran text and translations are loaded from AlQuran Cloud when online.</p>
+</div>
+
+<div class="lesson-card">
+<div class="lesson-top">
+<div><small id="verseCounter">VERSE 1</small><h3 id="surahTitle">Al-Fatihah</h3></div>
+<div class="surah-arabic" id="surahArabic">الفاتحة</div>
+</div>
+<div class="verse-arabic" id="verseArabic" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<div class="translation" id="translation">In the name of Allah, the Most Compassionate, the Most Merciful</div>
+<div class="audio-controls">
+<div class="audio-row">
+<select id="surahSelect" aria-label="Choose surah"></select>
+<select id="reciterSelect" aria-label="Choose reciter">
+<option value="Alafasy_128kbps">Mishary Rashid Alafasy</option>
+<option value="Abdurrahmaan_As-Sudais_192kbps">Abdurrahmaan As-Sudais</option>
+<option value="Abdul_Basit_Murattal_192kbps">Abdul Basit (Murattal)</option>
+<option value="Husary_128kbps">Mahmoud Khalil Al-Husary</option>
+</select>
+</div>
+<div class="audio-main">
+<button id="prevVerse">|◀</button>
+<button class="main-play" id="playPause">▶</button>
+<button id="nextVerse">▶|</button>
+<button id="repeatVerse">↻</button>
+<span class="audio-status" id="audioStatus">Ready to play</span>
+</div>
+<div class="progress"><div id="progressFill"></div></div>
+<audio id="quranAudio" preload="none"></audio>
+<div style="display:flex;justify-content:space-between;gap:10px;margin-top:12px;align-items:center">
+<label style="font-size:10px;color:var(--muted)"><input type="checkbox" id="continuous" checked> Play full surah continuously</label>
+<span style="font-size:10px;color:var(--muted)" id="ayahTotal"></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="fees" id="fees">
+<div class="container">
+<div class="eyebrow">Monthly fees</div>
+<h2>A schedule that <em>fits.</em></h2>
+<div class="pricing-box">
+<div class="pricing-options">
+<strong style="font-size:11px">Show fees in</strong>
+<div class="currency-row">
+<button class="chip active" data-currency="USD">USD</button>
+<button class="chip" data-currency="GBP">GBP</button>
+<button class="chip" data-currency="CAD">CAD</button>
+<button class="chip" data-currency="EUR">EUR</button>
+</div>
+<strong style="font-size:11px">Choose weekly classes</strong>
+<div class="plan-row">
+<button class="plan active" data-days="2">2 days/wk<br><b>$30</b></button>
+<button class="plan" data-days="3">3 days/wk<br><b>$40</b></button>
+<button class="plan" data-days="4">4 days/wk<br><b>$48</b></button>
+<button class="plan" data-days="5">5 days/wk<br><b>$55</b></button>
+</div>
+<label style="font-size:11px;color:var(--muted)"><input type="checkbox" id="sibling"> Show 20% sibling discount</label>
+</div>
+<div class="pricing-result">
+<small id="planLabel">2 DAYS A WEEK</small>
+<div class="price" id="planPrice">$30<span> / month</span></div>
+<p>8 one-to-one classes · 30 minutes each</p>
+<a href="#contact" class="btn btn-primary" style="align-self:flex-start">Try this plan</a>
+</div>
+</div>
+<p class="muted" style="font-size:10px;margin-top:12px">Sample fee display — update these amounts to your academy's confirmed fees before publishing.</p>
+</div>
+</section>
+
+<section id="faq">
+<div class="container faq-grid">
+<div><div class="eyebrow">Before you enrol</div><h2>Families often <em>ask.</em></h2><a href="#contact" style="font-size:11px;color:var(--mint)">Ask admissions</a></div>
+<div class="faq-list">
+<details><summary>Can my child start without knowing Arabic?</summary><p>Yes. Beginners can start with Noorani Qaida and learn the Arabic letters and sounds step by step.</p></details>
+<details><summary>Can I request a female Quran teacher?</summary><p>Yes. Mention your preference in the enquiry form and the academy can confirm tutor availability.</p></details>
+<details><summary>Can we take classes from the USA, Canada, the UK or Europe?</summary><p>Online lessons can be attended from anywhere with a stable internet connection. Class timings can be discussed across time zones.</p></details>
+<details><summary>How does a live class work?</summary><p>Your teacher meets you online for a one-to-one lesson, listens to your recitation and guides you through the lesson.</p></details>
+<details><summary>How can I follow my child's progress?</summary><p>Ask the teacher for regular feedback on lesson goals, reading progress and revision.</p></details>
+<details><summary>Can we get material to practise at home?</summary><p>Your teacher can suggest suitable practice material based on the student's current level.</p></details>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0" id="contact">
+<div class="container">
+<div class="cta-panel">
+<div>
+<div class="eyebrow">Three free classes</div>
+<h2>Meet your <em>Quran teacher.</em></h2>
+<p>Tell us your goal. We'll arrange a time and suggest a learning plan after your trial.</p>
+<div class="contact-direct">
+<a href="https://wa.me/923359195417" target="_blank" rel="noopener">WhatsApp: +92 335 9195417</a>
+<a href="mailto:rizvisher028@gmail.com">Email: rizvisher028@gmail.com</a>
+</div>
+</div>
+<div class="cta-actions">
+<button class="btn btn-gold" id="openModal">Request my free trial</button>
+<small>WhatsApp: +92 335 9195417</small>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-top">
+<div class="footer-about">
+<a class="brand" href="#home"><span class="brand-mark">الفتح</span><span class="brand-name">Al Fath<small>Quran Academy</small></span></a>
+<p>Live Quran lessons for children and adults. Learn to read, recite and memorise the Quran with guidance and care.</p>
+</div>
+<div class="footer-col">
+<strong>QURAN COURSES</strong>
+<a href="#courses">Noorani Qaida</a>
+<a href="#courses">Reading with Tajweed</a>
+<a href="#courses">Hifz-ul-Quran</a>
+<a href="#courses">Quran Nazra</a>
+<a href="#courses">Quran Translation</a>
+</div>
+<div class="footer-col">
+<strong>FOR FAMILIES</strong>
+<a href="#courses">Quran Tafseer</a>
+<a href="#courses">Namaz & Daily Duas</a>
+<a href="#courses">Islamic Studies</a>
+<a href="#fees">Fee structure</a>
+<a href="#faq">Class FAQs</a>
+</div>
+<div class="footer-col">
+<strong>ADMISSIONS</strong>
+<a href="https://wa.me/923359195417" target="_blank" rel="noopener">WhatsApp: +92 335 9195417</a>
+<a href="mailto:rizvisher028@gmail.com">rizvisher028@gmail.com</a>
+<a href="#contact">Request a free trial</a>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year"></span> Al Fath Quran Academy. All rights reserved.</span>
+<span>Learn the Quran, one letter at a time. · <a href="#home">Back to top ↑</a></span>
+</div>
+</div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp-float"
+href="https://wa.me/923359195417?text=Assalamu%20Alaikum!%20Welcome%20to%20Al%20Fath%20Quran%20Academy.%20I%20am%20interested%20in%20Quran%20classes.%20Please%20share%20course%20details."
+target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.02 3.2c-7.04 0-12.76 5.7-12.76 12.72 0 2.24.59 4.43 1.71 6.37L3.15 28.8l6.69-1.75a12.8 12.8 0 0 0 6.17 1.58h.01c7.03 0 12.75-5.71 12.75-12.73 0-3.4-1.32-6.6-3.73-9.01a12.68 12.68 0 0 0-9.02-3.69zm0 23.27h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-3.98 1.04 1.06-3.88-.25-.4a10.55 10.55 0 0 1-1.62-5.6c0-5.84 4.75-10.59 10.6-10.59 2.83 0 5.49 1.1 7.49 3.1 2 2 3.1 4.66 3.1 7.49 0 5.84-4.76 10.59-10.6 10.59zm5.81-7.93c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.57-1.88-1.75-2.2-.18-.32-.02-.49.14-.65.15-.14.32-.37.48-.55.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.71-1.72-.98-2.36-.26-.62-.52-.54-.71-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.08-1.11 2.64s1.14 3.06 1.3 3.27c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.53 1.81.68.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.51.26-.74.26-1.37.18-1.51-.08-.13-.29-.21-.61-.37z"/>
+</svg>
+</a>
+
+<div class="modal" id="trialModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modal-card">
+<button class="modal-close" id="closeModal">×</button>
+<div class="eyebrow">Start learning</div>
+<h3 id="modalTitle">Request a free trial</h3>
+<form id="trialForm" class="form-grid">
+<input name="name" placeholder="Your name" required>
+<input name="email" type="email" placeholder="Email address" required>
+<input name="whatsapp" placeholder="WhatsApp number" required>
+<select name="course">
+<option>Noorani Qaida</option>
+<option>Quran Reading with Tajweed</option>
+<option>Hifz-ul-Quran</option>
+<option>Quran Nazra</option>
+<option>Quran Translation</option>
+<option>Quran Tafseer</option>
+<option>Namaz & Daily Duas</option>
+<option>Basic Islamic Studies</option>
+<option>Quran for Beginners</option>
+</select>
+<textarea name="message" placeholder="Student age, preferred timings or any questions"></textarea>
+<button class="btn btn-primary full" type="submit">Send enquiry by email</button>
+</form>
+<p class="form-note">Your email app will open with the enquiry details. You can review and send the message from there.</p>
+</div>
+</div>
+
+<script>
+const surahs=[
+["Al-Fatihah","الفاتحة",7],["Al-Baqarah","البقرة",286],["Aal-E-Imran","آل عمران",200],["An-Nisa","النساء",176],["Al-Maidah","المائدة",120],["Al-Anam","الأنعام",165],["Al-Araf","الأعراف",206],["Al-Anfal","الأنفال",75],["At-Tawbah","التوبة",129],["Yunus","يونس",109],["Hud","هود",123],["Yusuf","يوسف",111],["Ar-Rad","الرعد",43],["Ibrahim","إبراهيم",52],["Al-Hijr","الحجر",99],["An-Nahl","النحل",128],["Al-Isra","الإسراء",111],["Al-Kahf","الكهف",110],["Maryam","مريم",98],["Ta-Ha","طه",135],["Al-Anbiya","الأنبياء",112],["Al-Hajj","الحج",78],["Al-Muminun","المؤمنون",118],["An-Nur","النور",64],["Al-Furqan","الفرقان",77],["Ash-Shuara","الشعراء",227],["An-Naml","النمل",93],["Al-Qasas","القصص",88],["Al-Ankabut","العنكبوت",69],["Ar-Rum","الروم",60],["Luqman","لقمان",34],["As-Sajdah","السجدة",30],["Al-Ahzab","الأحزاب",73],["Saba","سبأ",54],["Fatir","فاطر",45],["Ya-Sin","يس",83],["As-Saffat","الصافات",182],["Sad","ص",88],["Az-Zumar","الزمر",75],["Ghafir","غافر",85],["Fussilat","فصلت",54],["Ash-Shura","الشورى",53],["Az-Zukhruf","الزخرف",89],["Ad-Dukhan","الدخان",59],["Al-Jathiyah","الجاثية",37],["Al-Ahqaf","الأحقاف",35],["Muhammad","محمد",38],["Al-Fath","الفتح",29],["Al-Hujurat","الحجرات",18],["Qaf","ق",45],["Adh-Dhariyat","الذاريات",60],["At-Tur","الطور",49],["An-Najm","النجم",62],["Al-Qamar","القمر",55],["Ar-Rahman","الرحمن",78],["Al-Waqiah","الواقعة",96],["Al-Hadid","الحديد",29],["Al-Mujadila","المجادلة",22],["Al-Hashr","الحشر",24],["Al-Mumtahanah","الممتحنة",13],["As-Saff","الصف",14],["Al-Jumuah","الجمعة",11],["Al-Munafiqun","المنافقون",11],["At-Taghabun","التغابن",18],["At-Talaq","الطلاق",12],["At-Tahrim","التحريم",12],["Al-Mulk","الملك",30],["Al-Qalam","القلم",52],["Al-Haqqah","الحاقة",52],["Al-Maarij","المعارج",44],["Nuh","نوح",28],["Al-Jinn","الجن",28],["Al-Muzzammil","المزمل",20],["Al-Muddaththir","المدثر",56],["Al-Qiyamah","القيامة",40],["Al-Insan","الإنسان",31],["Al-Mursalat","المرسلات",50],["An-Naba","النبأ",40],["An-Naziat","النازعات",46],["Abasa","عبس",42],["At-Takwir","التكوير",29],["Al-Infitar","الإنفطار",19],["Al-Mutaffifin","المطففين",36],["Al-Inshiqaq","الإنشقاق",25],["Al-Buruj","البروج",22],["At-Tariq","الطارق",17],["Al-Ala","الأعلى",19],["Al-Ghashiyah","الغاشية",26],["Al-Fajr","الفجر",30],["Al-Balad","البلد",20],["Ash-Shams","الشمس",15],["Al-Lail","الليل",21],["Ad-Duha","الضحى",11],["Ash-Sharh","الشرح",8],["At-Tin","التين",8],["Al-Alaq","العلق",19],["Al-Qadr","القدر",5],["Al-Bayyinah","البينة",8],["Az-Zalzalah","الزلزلة",8],["Al-Adiyat","العاديات",11],["Al-Qariah","القارعة",11],["At-Takathur","التكاثر",8],["Al-Asr","العصر",3],["Al-Humazah","الهمزة",9],["Al-Fil","الفيل",5],["Quraysh","قريش",4],["Al-Maun","الماعون",7],["Al-Kawthar","الكوثر",3],["Al-Kafirun","الكافرون",6],["An-Nasr","النصر",3],["Al-Masad","المسد",5],["Al-Ikhlas","الإخلاص",4],["Al-Falaq","الفلق",5],["An-Nas","الناس",6]
+];
+
+const $=id=>document.getElementById(id);
+const surahSelect=$("surahSelect"),audio=$("quranAudio");
+let surahIndex=0,ayah=1,arabicAyahs=[],englishAyahs=[],repeat=false,playingSequence=false;
+
+const pad=n=>String(n).padStart(3,"0");
+function audioUrl(){
+return `https://everyayah.com/data/${$("reciterSelect").value}/${pad(surahIndex+1)}${pad(ayah)}.mp3`;
+}
+function updateDisplay(){
+const s=surahs[surahIndex];
+$("surahTitle").textContent=s[0];
+$("surahArabic").textContent=s[1];
+$("verseCounter").textContent=`VERSE ${ayah} OF ${s[2]}`;
+$("ayahTotal").textContent=`${s[2]} verses`;
+$("verseArabic").textContent=arabicAyahs[ayah-1]||"Loading Quran text…";
+$("translation").textContent=englishAyahs[ayah-1]||"";
+$("audioStatus").textContent=`${s[0]} · Verse ${ayah}`;
+$("progressFill").style.width="0%";
+}
+
+async function loadSurah(index){
+surahIndex=index;ayah=1;arabicAyahs=[];englishAyahs=[];updateDisplay();
+$("audioStatus").textContent="Loading verses…";
+try{
+const [ar,en]=await Promise.all([
+fetch(`https://api.alquran.cloud/v1/surah/${index+1}/quran-uthmani`).then(r=>r.json()),
+fetch(`https://api.alquran.cloud/v1/surah/${index+1}/en.sahih`).then(r=>r.json())
+]);
+if(ar.code===200)arabicAyahs=ar.data.ayahs.map(x=>x.text);
+if(en.code===200)englishAyahs=en.data.ayahs.map(x=>x.text);
+updateDisplay();
+}catch(e){
+$("audioStatus").textContent="Text unavailable — check your connection";
+$("verseArabic").textContent="Please connect to the internet to load Quran text.";
+}
+}
+
+function loadAndPlay(){
+audio.src=audioUrl();
+$("audioStatus").textContent="Loading audio…";
+audio.play().then(()=>$("playPause").textContent="Ⅱ").catch(()=>$("audioStatus").textContent="Audio could not load. Check connection.");
+}
+function playCurrent(){
+playingSequence=$("continuous").checked;
+loadAndPlay();
+}
+function next(){
+if(ayah<surahs[surahIndex][2]){
+ayah++;updateDisplay();
+if(!audio.paused)loadAndPlay();
+else audio.src=audioUrl();
+}else if(playingSequence){
+if(surahIndex<113){
+surahIndex++;surahSelect.value=surahIndex;
+loadSurah(surahIndex).then(loadAndPlay);
+}else{
+playingSequence=false;
+$("audioStatus").textContent="Completed";
+}
+}
+}
+function previous(){
+if(ayah>1)ayah--;
+else if(surahIndex>0){
+surahIndex--;surahSelect.value=surahIndex;
+ayah=surahs[surahIndex][2];
+loadSurah(surahIndex);
+}
+updateDisplay();
+if(!audio.paused)loadAndPlay();
+else audio.src=audioUrl();
+}
+
+surahs.forEach((s,i)=>{
+const o=document.createElement("option");
+o.value=i;o.textContent=`${i+1}. ${s[0]} — ${s[1]}`;
+surahSelect.appendChild(o);
+});
+
+surahSelect.addEventListener("change",()=>{
+audio.pause();$("playPause").textContent="▶";
+loadSurah(Number(surahSelect.value));
+});
+
+$("playPause").addEventListener("click",()=>{
+if(audio.paused){
+if(!audio.src)playCurrent();
+else audio.play().then(()=>$("playPause").textContent="Ⅱ").catch(()=>playCurrent());
+}else{
+audio.pause();$("playPause").textContent="▶";
+}
+});
+
+$("prevVerse").addEventListener("click",previous);
+$("nextVerse").addEventListener("click",()=>{
+const wasPlaying=!audio.paused;
+next();
+if(wasPlaying&&ayah<=surahs[surahIndex][2])loadAndPlay();
+});
+$("repeatVerse").addEventListener("click",()=>{
+repeat=!repeat;
+$("repeatVerse").style.color=repeat?"var(--mint)":"var(--cream)";
+});
+$("reciterSelect").addEventListener("change",()=>{
+if(!audio.paused)loadAndPlay();
+else audio.src=audioUrl();
+});
+
+audio.addEventListener("ended",()=>{
+if(repeat){loadAndPlay();return;}
+if(playingSequence){
+if(ayah<surahs[surahIndex][2]){
+ayah++;updateDisplay();loadAndPlay();
+}else if(surahIndex<113){
+surahIndex++;surahSelect.value=surahIndex;
+loadSurah(surahIndex).then(loadAndPlay);
+}else{
+playingSequence=false;
+$("playPause").textContent="▶";
+$("audioStatus").textContent="Completed";
+}
+}else $("playPause").textContent="▶";
+});
+
+audio.addEventListener("timeupdate",()=>{
+if(audio.duration)$("progressFill").style.width=(audio.currentTime/audio.duration*100)+"%";
+});
+
+$("heroPlay").addEventListener("click",()=>{
+document.querySelector("#lesson").scrollIntoView({behavior:"smooth"});
+setTimeout(()=>{if(audio.paused)playCurrent();},500);
+});
+
+$("year").textContent=new Date().getFullYear();
+loadSurah(0);
+
+$("menuToggle").addEventListener("click",()=>$("navLinks").classList.toggle("open"));
+document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>$("navLinks").classList.remove("open")));
+
+/* Fee calculator */
+const rates={USD:1,GBP:.79,CAD:1.36,EUR:.92};
+let currency="USD",days=2;
+const base={2:30,3:40,4:48,5:55};
+function updatePrice(){
+let value=base[days]*rates[currency];
+if($("sibling").checked)value*=.8;
+$("planLabel").textContent=`${days} DAYS A WEEK`;
+const symbol=currency==="USD"?"$":currency==="GBP"?"£":currency==="EUR"?"€":"C$";
+$("planPrice").innerHTML=`${symbol}${value.toFixed(2)}<span> / month</span>`;
+}
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");currency=b.dataset.currency;
+document.querySelectorAll(".plan").forEach(p=>{
+const symbol=currency==="USD"?"$":currency==="GBP"?"£":currency==="EUR"?"€":"C$";
+p.querySelector("b").textContent=symbol+(base[p.dataset.days]*rates[currency]).toFixed(0);
+});
+updatePrice();
+}));
+document.querySelectorAll(".plan").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".plan").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");days=Number(b.dataset.days);updatePrice();
+}));
+$("sibling").addEventListener("change",updatePrice);
+updatePrice();
+
+/* Trial enquiry modal */
+$("openModal").addEventListener("click",()=>$("trialModal").classList.add("open"));
+$("closeModal").addEventListener("click",()=>$("trialModal").classList.remove("open"));
+$("trialModal").addEventListener("click",e=>{
+if(e.target===$("trialModal"))$("trialModal").classList.remove("open");
+});
+
+$("trialForm").addEventListener("submit",e=>{
+e.preventDefault();
+const d=new FormData(e.target);
+const subject=encodeURIComponent("Free trial request - Al Fath Quran Academy");
+const body=encodeURIComponent(
+`Name: ${d.get("name")}\nEmail: ${d.get("email")}\nWhatsApp: ${d.get("whatsapp")}\nCourse: ${d.get("course")}\nMessage: ${d.get("message")}`
+);
+window.location.href=`mailto:rizvisher028@gmail.com?subject=${subject}&body=${body}`;
+});
+</script>
+</body>
+</html>
